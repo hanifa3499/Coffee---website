@@ -5,12 +5,13 @@ This project is perfect for showcasing a café, coffee brand, or restaurant with
 
 🚀 Live Demo
 
-👉 Add your website URL here
-https://your-live-demo-link.com
+👉 website link
+https://github.com/hanifa3499/Coffee---website
+
 
 📸 Preview
 
-Add your screenshots here:
+screenshots here:
 
 /images/hero.png
 /images/menu.png
@@ -117,5 +118,5 @@ It helps more people find it.
 
 For business inquiries or collaborations:
 
-Email: your-email-here
-Website: your-website-here
+Email: bubahanifa20@gmail.com
+Website: Coffee - website
