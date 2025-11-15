@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Coffee Haven ☕</title>
+
+  <!-- Tailwind (CDN) -->
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+
+  <!-- Font Awesome 6 CSS (CDN) -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    integrity="sha512-4oVXXq9+K7PeYbK9IfrUKe5N8XHcBzTxkkA0LqT9b8MxqzvJ9kEbp+jXzDlYqQWQ7q/N3dD2vF3udI/2w5nQEg=="
+    crossorigin="anonymous"
+    referrerpolicy="no-referrer"
+  />
+</head>
+
+<body class="bg-cover bg-fixed bg-center text-gray-800 font-[Poppins,sans-serif]"
+  style="background-image: url('images/hero.jpg'); background-blend-mode: overlay;">
+
+  <!-- Navbar -->
+  <header class="fixed w-full bg-white shadow-md z-10">
+    <div class="container mx-auto flex justify-between items-center py-4 px-6">
+      <h1 class="text-2xl font-bold text-brown-700">☕ Coffee Haven</h1>
+      <nav class="hidden md:flex space-x-6">
+        <a href="index.html" class="hover:text-yellow-700">Home</a>
+        <a href="about.html" class="hover:text-yellow-700">About</a>
+        <a href="menu.html" class="hover:text-yellow-700">Menu</a>
+        <a href="shop.html" class="hover:text-yellow-700">Shop</a>
+        <a href="contact.html" class="hover:text-yellow-700">Contact</a>
+      </nav>
+      <button id="cart-btn" class="text-yellow-700 text-xl">
+        <i class="fa-solid fa-cart-shopping"></i>
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section
+    class="h-screen bg-cover bg-center flex items-center justify-center text-center relative"
+    style="background-image: url('images/hero-bg.jpg'); background-attachment: fixed; background-repeat: no-repeat; background-size: cover;"
+  >
+    <!-- Overlay for readability -->
+    <div class="absolute inset-0 bg-[#3b2f2f]/50"></div>
+
+    <!-- Hero Content -->
+    <div class="relative z-10 bg-white/10 backdrop-blur-sm p-10 rounded-2xl text-brown shadow-lg">
+      <h2 class="text-4xl md:text-6xl font-bold mb-4 drop-shadow-lg">
+        Brewed with Passion,<br />Served with Love.
+      </h2>
+      <div class="space-x-4">
+        <a
+          href="shop.html"
+          class="bg-yellow-600 hover:bg-yellow-700 text-white px-6 py-3 rounded-lg shadow-md transition"
+          >Order Now</a
+        >
+        <a
+          href="menu.html"
+          class="bg-white text-yellow-700 hover:bg-gray-100 px-6 py-3 rounded-lg shadow-md transition"
+          >Explore Menu</a
+        >
+      </div>
+    </div>
+  </section>
+
+  <!-- About Preview -->
+  <section class="py-16 bg-[#fdfbf9]">
+    <div class="container mx-auto grid md:grid-cols-2 gap-10 items-center px-16">
+      <img src="images/about.jpg" alt="About Coffee Haven" class="rounded-2xl shadow-lg">
+      <div>
+        <h3 class="text-3xl font-bold mb-4 text-yellow-800">About Coffee Haven</h3>
+        <p class="text-gray-600 mb-4">
+          At Coffee Haven, we believe every cup tells a story. Our beans are carefully sourced,
+          roasted with care, and brewed to perfection — giving you that warm, rich aroma that
+          makes every sip special.
+        </p>
+        <a href="about.html" class="text-yellow-700 font-semibold hover:underline">Read More →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Products -->
+  <section class="py-16">
+    <div class="container mx-auto px-6 text-center">
+      <h3 class="text-3xl font-bold mb-10 text-yellow-800">Our Favorites</h3>
+      <div class="grid sm:grid-cols-2 md:grid-cols-4 gap-8">
+        <!-- Product Card -->
+        <div class="bg-white rounded-xl shadow-md hover:shadow-xl transition p-4">
+          <img src="images/coffee1.jpg" alt="Espresso" class="rounded-lg mb-4">
+          <h4 class="font-semibold text-lg">Espresso</h4>
+          <p class="text-gray-600 mb-2">$5.00</p>
+          <button class="bg-yellow-600 hover:bg-yellow-700 text-white px-4 py-2 rounded">Add to Cart</button>
+        </div>
+
+        <div class="bg-white rounded-xl shadow-md hover:shadow-xl transition p-4">
+          <img src="images/coffee2.jpg" alt="Cappuccino" class="rounded-lg mb-4">
+          <h4 class="font-semibold text-lg">Cappuccino</h4>
+          <p class="text-gray-600 mb-2">$6.50</p>
+          <button class="bg-yellow-600 hover:bg-yellow-700 text-white px-4 py-2 rounded">Add to Cart</button>
+        </div>
+
+        <div class="bg-white rounded-xl shadow-md hover:shadow-xl transition p-4">
+          <img src="images/coffee3.jpg" alt="Latte" class="rounded-lg mb-4">
+          <h4 class="font-semibold text-lg">Latte</h4>
+          <p class="text-gray-600 mb-2">$7.00</p>
+          <button class="bg-yellow-600 hover:bg-yellow-700 text-white px-4 py-2 rounded">Add to Cart</button>
+        </div>
+
+        <div class="bg-white rounded-xl shadow-md hover:shadow-xl transition p-4">
+          <img src="images/coffee4.jpg" alt="Mocha" class="rounded-lg mb-4">
+          <h4 class="font-semibold text-lg">Mocha</h4>
+          <p class="text-gray-600 mb-2">$7.50</p>
+          <button class="bg-yellow-600 hover:bg-yellow-700 text-white px-4 py-2 rounded">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-yellow-900 text-white text-center py-6">
+    <p>© 2025 Coffee Haven | All Rights Reserved</p>
+    <p class="text-sm mt-2">
+      Follow us:
+      <a href="https://facebook.com" target="_blank" class="hover:text-yellow-400 mx-2">
+        <i class="fa-brands fa-facebook-f"></i>
+      </a>
+      <a href="https://instagram.com" target="_blank" class="hover:text-yellow-400 mx-2">
+        <i class="fa-brands fa-instagram"></i>
+      </a>
+      <a href="https://twitter.com" target="_blank" class="hover:text-yellow-400 mx-2">
+        <i class="fa-brands fa-x-twitter"></i>
+      </a>
+    </p>
+  </footer>
+
+</body>
+</html>
